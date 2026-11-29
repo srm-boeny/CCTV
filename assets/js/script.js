@@ -68,16 +68,16 @@ FRONT FROID AXE PAR 32S/30E, 37S/33E, 40S/37E ET 41S/49E
 
 
     const templates = [
-    `Temps ensoleillé sur l'ensemble de la région Boeny, notamment à Soalala, Mitsinjo et MahajangaII.
-**Vents** : Vents faibles à modérés de secteur NNW (8 à 23 km/h), avec des rafales atteignant 26 km/h à Soalala.
+    `Temps partiellement nuageux sur la majeure partie de la région Boeny, avec des averses localisées dans l'Ouest, notamment à Soalala et Mitsinjo.
+**Vents** : Vents modérés de secteurs Sud-Sud-Est à Nord-Nord-Ouest, avec des vitesses moyennes comprises entre 13 et 24 km/h. Des rafales jusqu'à 24 km/h sont prévues à AmbatoBoeny.
 **Températures minimales** : entre 26 et 28 °C
-**Températures maximales** : entre 34 et 38 °C`,
-    `Des averses sont attendues sur l'Ouest de la région (Soalala, Mitsinjo) dès le matin et s'étendront à l'intérieur (Marovoay, AmbatoBoeny) l'après-midi, tandis que le temps restera plus dégagé ou partiellement nuageux sur les parties Est (MahajangaI, MahajangaII).
-**Vents** : Vents faibles à modérés, majoritairement de secteur Sud à Sud-Ouest, soufflant entre 11 et 19 km/h, avec des rafales pouvant atteindre 26 km/h à MahajangaI.
-**Températures minimales** : entre 25 et 27 °C
-**Températures maximales** : entre 33 et 38 °C`,
-    `La région Boeny sera caractérisée par des averses éparses le matin sur la majeure partie de son territoire, hormis à AmbatoBoeny où le ciel sera partiellement nuageux, avec une intensification des averses l'après-midi particulièrement sur les parties intérieures (Marovoay, AmbatoBoeny) et Est (MahajangaII).
-**Vents** : Vents faibles à modérés de secteur Ouest à Sud-Ouest, avec des vitesses moyennes entre 8 et 19 km/h, et des rafales pouvant atteindre 26 km/h à MahajangaI.
+**Températures maximales** : entre 33 et 39 °C`,
+    `La journée sera marquée par des averses sur l'ensemble de la région Boeny, plus éparses le matin, notamment à l'Ouest (Soalala, Mitsinjo), et devenant plus généralisées et parfois soutenues l'après-midi, particulièrement à AmbatoBoeny.
+**Vents** : Vents faibles à modérés de secteur Ouest à Sud-Ouest, avec des vitesses moyennes de 9 à 18 km/h et des rafales pouvant atteindre 26 km/h à MahajangaI.
+**Températures minimales** : entre 24 et 26 °C
+**Températures maximales** : entre 33 et 39 °C`,
+    `Des averses légères sont attendues sur l'ensemble de la région Boeny pour la majeure partie de la journée, avec une matinée ensoleillée à MahajangaI.
+**Vents** : Vents faibles à modérés de secteur SSW à Ouest, soufflant entre 7 et 16 km/h, avec des rafales pouvant atteindre 23 km/h à MahajangaI.
 **Températures minimales** : entre 24 et 25 °C
 **Températures maximales** : entre 33 et 37 °C`
 ];
