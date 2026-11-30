@@ -70,17 +70,17 @@ LIGNE DE CONVERGENCE AXEE PAR 20S/57E, 23S/57E, 24S/58E ET 26S/57E.
 
 
     const templates = [
-    `Temps partiellement nuageux sur la majeure partie de la région Boeny, avec des averses localisées dans l'Ouest, notamment à Soalala et Mitsinjo.
-**Vents** : Vents modérés de secteurs Sud-Sud-Est à Nord-Nord-Ouest, avec des vitesses moyennes comprises entre 13 et 24 km/h. Des rafales jusqu'à 24 km/h sont prévues à AmbatoBoeny.
-**Températures minimales** : entre 26 et 28 °C
-**Températures maximales** : entre 33 et 39 °C`,
-    `La journée sera marquée par des averses sur l'ensemble de la région Boeny, plus éparses le matin, notamment à l'Ouest (Soalala, Mitsinjo), et devenant plus généralisées et parfois soutenues l'après-midi, particulièrement à AmbatoBoeny.
-**Vents** : Vents faibles à modérés de secteur Ouest à Sud-Ouest, avec des vitesses moyennes de 9 à 18 km/h et des rafales pouvant atteindre 26 km/h à MahajangaI.
-**Températures minimales** : entre 24 et 26 °C
-**Températures maximales** : entre 33 et 39 °C`,
-    `Des averses légères sont attendues sur l'ensemble de la région Boeny pour la majeure partie de la journée, avec une matinée ensoleillée à MahajangaI.
-**Vents** : Vents faibles à modérés de secteur SSW à Ouest, soufflant entre 7 et 16 km/h, avec des rafales pouvant atteindre 23 km/h à MahajangaI.
-**Températures minimales** : entre 24 et 25 °C
+    `L'après-midi sera pluvieuse sur l'ensemble de la région Boeny, avec des averses légères à MahajangaI et Soalala (Ouest), des pluies modérées sur Mitsinjo, AmbatoBoeny (intérieur) et MahajangaII (Est), et des pluies fortes sur Marovoay (intérieur).
+**Vents** : Vents faibles à modérés de secteur Nord-Ouest, avec des vitesses moyennes entre 8 et 23 km/h, et des rafales atteignant 21 km/h à MahajangaII.
+**Températures minimales** : entre 25 et 26 °C
+**Températures maximales** : entre 32 et 36 °C`,
+    `Des averses de pluie légères sont attendues le matin sur la majorité de la région Boeny, s'atténuant pour laisser place à un temps plus clair à l'Ouest (Soalala et MahajangaI) l'après-midi, tandis que des averses de pluie sont prévues à Mitsinjo et des averses légères persisteront dans les parties intérieures (Marovoay, AmbatoBoeny, MahajangaII).
+**Vents** : Vents faibles à modérés de secteur Sud-Sud-Ouest à Ouest-Sud-Ouest, avec des vitesses moyennes entre 7 et 16 km/h et des rafales pouvant atteindre 23 km/h à MahajangaI.
+**Températures minimales** : entre 25 et 25 °C
+**Températures maximales** : entre 33 et 37 °C`,
+    `La journée sera marquée par des averses de pluie, légères à modérées, sur la plupart de la région Boeny, notamment à l'Ouest (Soalala, Mitsinjo) et dans les terres intérieures (Marovoay, AmbatoBoeny). MahajangaI connaîtra un début de journée ensoleillé, devenant partiellement nuageux l'après-midi.
+**Vents** : Vents faibles à modérés de secteurs variables (principalement Ouest à l'Ouest, Est à l'intérieur), avec des vitesses moyennes entre 7 et 15 km/h. Des rafales jusqu'à 21 km/h sont attendues à Soalala.
+**Températures minimales** : entre 25 et 26 °C
 **Températures maximales** : entre 33 et 37 °C`
 ];
 
