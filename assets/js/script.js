@@ -66,18 +66,18 @@ FRONT FROID AXE PAR 21S/49E, 22S/54E, 28S/63E ET 34S/67E
 
 
     const templates = [
-    `Temps passagèrement pluvieux et averses éparses attendus l'après-midi sur l'ensemble de la région, notamment à MahajangaI, Marovoay et MahajangaII.
-**Vents** : Vents faibles à modérés de secteurs variables, avec des vitesses moyennes allant de 6 à 20 km/h et des rafales atteignant 20 km/h à AmbatoBoeny.
-**Températures minimales** : entre 25 et 26 °C
-**Températures maximales** : entre 33 et 37 °C.`,
-    `Temps partiellement nuageux le matin évoluant vers des Averses de pluie l'après-midi sur l'ensemble de la région, avec de la pluie plus marquée à Soalala et Mitsinjo à l'Ouest.
-**Vents** : Vents faibles à modérés de secteur Sud à Sud-Est, vitesses moyennes entre 8 et 14 km/h, avec des rafales atteignant 23 km/h à MahajangaI.
-**Températures minimales** : entre 24 et 26 °C
-**Températures maximales** : entre 34 et 37 °C.`,
-    `Temps généralement passagèrement nuageux le matin, devenant nuageux avec quelques Averses localisées l'après-midi à Mitsinjo et MahajangaII.
-**Vents** : Vents faibles à modérés, vitesses moyennes entre 5 et 16 km/h, avec des rafales atteignant 17 km/h à Soalala et 12 km/h à Marovoay.
+    `Temps pluvieux ou caractérisé par des averses orageuses l'après-midi sur l'ensemble de la région, notamment à Marovoay, AmbatoBoeny et MahajangaII.
+**Vents** : Vents faibles à modérés de secteur sud à sud-est, vitesses moyennes comprises entre 7 et 20 km/h, avec des rafales atteignant 26 km/h à MahajangaI et 17 km/h à Soalala.
 **Températures minimales** : entre 24 et 25 °C
-**Températures maximales** : entre 34 et 37 °C.`
+**Températures maximales** : entre 32 et 37 °C`,
+    `Temps généralement ensoleillé le matin, devenant nuageux avec des averses éparses l'après-midi notamment à MahajangaI, Mitsinjo, Marovoay et AmbatoBoeny.
+**Vents** : Vents faibles à modérés de secteur sud-ouest à sud-est, soufflant à des vitesses moyennes de 8 à 18 km/h, avec des rafales atteignant 22 km/h à MahajangaI.
+**Températures minimales** : entre 24 et 25 °C
+**Températures maximales** : entre 34 et 37 °C`,
+    `Temps ensoleillé le matin, devenant passagèrement pluvieux l’après-midi sur l'ensemble de la région.
+**Vents** : Vents faibles à modérés, vitesses moyennes entre 7 et 16 km/h, rafales atteignant 21 km/h à MahajangaI.
+**Températures minimales** : entre 22 et 25 °C
+**Températures maximales** : entre 34 et 36 °C`
 ];
 
 
