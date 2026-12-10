@@ -30,22 +30,35 @@ const MarineMessages = [
     {
         message: `**Bulletin marine cotière**
 
-
+NY METY HO TOETRY NY ANDRO AN-DRANOMASINA NY ZOMA 11 DESAMBRA 2026 AMIN’NY 06 ORA MARAINA HATRAMIN’NY SABOTSY 12 DESAMBRA 2026 AMIN’NY 06 ORA MARAINA
 
 **TANJONA VILANANDRO HATRANY ANALALAVA**
-`,
+ANALALAVA HATRANY AMIN’NY TANJONA BOBAOMBY Hanorana tandrifindrahona eo anelanelan’i Analalava sy Nosy-Be ny alina sy ny vao maraina.
+ Ho avy atsimo na atsimo atsinanana ny rivotra eo anelanelan’i Analalava sy Nosy-Be ka ho 20/40 km/ora, ho avy andrefana kosa any an-kafa ka ho 10/20 km/ora.
+ Ho tony na hadini-panonja ny ranomasina.
+ Haavon’ny onja 0.5/1m ny vao maraina, ho latsaky ny 0.5m kosa ny atoandro`,
         image: 'Image_marine_cotiere_SITEWEB-MHJ.png'
     },
     {
         message: `**BULLETIN MARINE HAUTE MER**
 
+BULLETIN DE PRÉVISION POUR LA MARINE DESTINE A LA NAVIGATION HAUTE MER (DE 10°S A 30°S / COTES AFRICAINES A 60°E ET DE 05°S A 30°S / 60°E A 70°E) ÉTABLI PAR MÉTÉO MADAGASCAR LE 10/12/2026 A 10 TU, VALABLE LE 10/12/2026 A 10 TU JUSQU’AU 11/12/2026 A 10 TU.
+ LE VENT DONNE DANS CE BULLETIN CORRESPOND AU VENT MOYEN EN NŒUD ET LA HAUTEUR DE VAGUE REPRÉSENTE LA HAUTEUR SIGNIFICATIVE (H1/3) EN MÈTRES
 
+**Situation generale**:
+.
 
-**Avis**:
-NEANT.
+BASSE PRESSION AU NORD DE 15S
+.
+
+FAIBLE DORSALE ANTICYCLONIQUE AU SUD DE 20S
+.
+
+PSEUDO-FRONT FROID AXE PAR 19S/60E, 23S/66E ET 25S/72E
 
 10S/20S :
-`,
+10S/20S : VENT : SECTEUR SUD 10/15, DEVENANT OUEST 05/10 PRES DES COTES MALAGASY ÉTAT DE LA MER : PEU AGITEE A AGITEE.
+ LOCALEMENT FORTE AU VOISINAGE DE 20S PAR HOULE DU SUD TEMPS : AVERSES ÉPARSES`,
         image: 'Image_marine_haute_mer_SITEWEB.png'
     }
 ];
