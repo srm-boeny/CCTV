@@ -53,18 +53,19 @@ NEANT.
 
 
     const templates = [
-    `Temps nuageux à pluvieux l'après-midi, avec des averses de pluie ou des fortes averses orageuses touchant l'ensemble de la région, notamment à MahajangaI, Soalala, Mitsinjo, Marovoay, AmbatoBoeny et MahajangaII.
-**Vents** : Vents faibles à modérés, avec des vitesses moyennes oscillant entre 9 et 19 km/h, et des rafales atteignant 16 km/h à AmbatoBoeny.
-**Températures minimales** : entre 23 et 26 °C
-**Températures maximales** : entre 33 et 37 °C`,
-    `Temps généralement ensoleillé le matin, cédant la place à des averses ou de la pluie l'après-midi sur l'ensemble de la région, notamment à MahajangaI.
-**Vents** : Vents faibles à modérés de secteur sud à sud-ouest, vitesse moyenne de 8 à 16 km/h et rafales atteignant 21 km/h à MahajangaI.
-**Températures minimales** : entre 23 et 25 °C
-**Températures maximales** : entre 33 et 36 °C`,
-    `Averses de pluie légères le matin et l'après-midi sur l'ensemble de la région Boeny, notamment à Mahajanga I, Soalala, Mitsinjo, Marovoay, AmbatoBoeny et Mahajanga II.
-**Vents** : Vents faibles à modérés de secteur sud-ouest à sud, vitesses moyennes entre 7 et 15 km/h, avec des rafales atteignant 19 km/h à Mahajanga I.
+    `Temps globalement variable avec des averses ou des pluies orographiques attendues dans l'après-midi et la nuit, notamment à AmbatoBoeny (fortes pluies) et des averses de pluie à Marovoay, MahajangaII et MahajangaI, tandis que Soalala profitera d'un temps plus clément.
+**Vents** : Vents faibles à modérés, avec des vitesses moyennes oscillant entre 8 et 19 km/h.
+**Températures minimales** : entre 24 et 25 °C
+**Températures maximales** : entre 28 et 32 °C`,
+    `Temps passagèrement nuageux le matin, évoluant vers des Averses de pluie éparses l'après-midi sur l'ensemble de la région Boeny.
+**Vents** : Vents faibles à modérés de secteur SW, vitesse moyenne entre 7 et 18 km/h, avec des rafales atteignant 19 km/h à Soalala et 14 km/h à Marovoay.
 **Températures minimales** : entre 23 et 24 °C
-**Températures maximales** : entre 33 et 36 °C`
+**Températures maximales** : entre 33 et 36 °C`,
+    `Temps globalement ensoleillé à passagèrement nuageux le matin, devenant localement pluvieux l'après-midi notamment à Marovoay et AmbatoBoeny, tandis que Mitsinjo connaîtra des averses dès le matin.
+**Vents** : Vents faibles à modérés de secteur SW à SSE, vitesses moyennes de 8 à 15 km/h, avec des rafales atteignant 17 km/h à AmbatoBo
+eny.
+**Températures minimales** : 24 °C
+**Températures maximales** : entre 33 et 35 °C.`
 ];
 
 
