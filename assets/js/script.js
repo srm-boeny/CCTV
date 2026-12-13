@@ -62,18 +62,20 @@ ANTICYCLONIQUE 1022 HPA CENTRE PAR 33S/45E
 
 
     const templates = [
-    `Temps globalement calme en journée, devenant pluvieux et orageux dans la nuit avec des averses de pluie prévues sur l'ensemble de la région, notamment à AmbatoBoeny, Marovoay et MahajangaII.
-**Vents** : Vents faibles à modérés, avec des vitesses moyennes oscillant entre 11 et 20 km/h.
-**Températures minimales** : entre 23 et 26 °C
-**Températures maximales** : entre 28 et 31 °C`,
-    `Temps partiellement nuageux à ensoleillé le matin, avec des averses de pluie éparses l'après-midi et la nuit, notamment à Soalala, Mitsinjo, Marovoay, AmbatoBoeny et MahajangaII.
-**Vents** : Vents faibles à modérés de secteur Sud-Ouest à Sud, soufflant entre 7 et 15 km/h, avec des rafales atteignant 14 km/h à Mitsinjo.
-**Températures minimales** : entre 23 et 24 °C
-**Températures maximales** : entre 33 et 35 °C`,
-    `Temps pluvieux ou caractérisé par des averses le matin, devenant passagèrement nuageux avec quelques légères averses l'après-midi sur l'ensemble de la région, notamment à Soalala et Mitsinjo à l'Ouest.
-**Vents** : Vents faibles à modérés, avec des vitesses moyennes comprises entre 7 et 14 km/h, et des rafales atteignant 20 km/h.
-**Températures minimales** : entre 23 et 24 °C
-**Températures maximales** : entre 32 et 35 °C`
+    `Temps clair à peu nuageux devenant passagèrement pluvieux ou or
+ageux la nuit, notamment à Mitsinjo, Marovoay, AmbatoBoeny et MahajangaII.
+**Vents** : Vents faibles à modérés de secteur Ouest à Nord-Ouest, avec des vitesses moyennes allant de 9 à 19 km/h.
+**Températures minimales** : entre 24 et 27 °C
+**Températures maximales** : entre 30 et 31 °C`,
+    `Temps globalement ensoleillé le matin devenant passagèrement nuageux avec des averses éparses l'après-midi sur l'ensemble de la région, notamment à Marovoay, AmbatoBoeny, MahajangaII et MahajangaI, tandis que des averses persisteront à Soalala et Mitsinjo.
+**Vents** : Vents faibles à modérés de secteur SW à SSW, vitesse moyenne entre 6 et 16 km/h, avec des rafales atteignant 21 km/h à MahajangaI.
+**Températures minimales** : entre 23 et 25 °C
+**Températures maximales** : entre 33 et 36 °C.`,
+    `Temps passagèrement nuageux le matin avec des averses éparses, devenant pluvieux l'après-midi sur l'ensemble de la région du Boeny, notamment à Mah
+ajanga, Soalala, Mitsinjo, Marovoay et Ambato-Boeny.
+**Vents** : Vents faibles à modérés, vitesses moyennes comprises entre 7 et 14 km/h, avec des rafales atteignant 19 km/h à MahajangaI.
+**Températures minimales** : entre 24 et 25 °C
+**Températures maximales** : entre 33 et 36 °C`
 ];
 
 
