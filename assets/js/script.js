@@ -65,18 +65,16 @@ ANTICYCLONE 1019 HPA CENTRE PAR 34S/57E.
 
 
     const templates = [
-    `Temps clair à peu nuageux devenant passagèrement pluvieux ou or
-ageux la nuit, notamment à Mitsinjo, Marovoay, AmbatoBoeny et MahajangaII.
-**Vents** : Vents faibles à modérés de secteur Ouest à Nord-Ouest, avec des vitesses moyennes allant de 9 à 19 km/h.
+    `Temps clair à peu nuageux devenant passagèrement orageux avec des averses de pluie à AmbatoBoeny dans l'intérieur de la région.
+**Vents** : Vents faibles à modérés de secteur Ouest à Nord-Ouest, soufflant à des vitesses moyennes entre 7 et 15 km/h.
 **Températures minimales** : entre 24 et 27 °C
 **Températures maximales** : entre 30 et 31 °C`,
-    `Temps globalement ensoleillé le matin devenant passagèrement nuageux avec des averses éparses l'après-midi sur l'ensemble de la région, notamment à Marovoay, AmbatoBoeny, MahajangaII et MahajangaI, tandis que des averses persisteront à Soalala et Mitsinjo.
-**Vents** : Vents faibles à modérés de secteur SW à SSW, vitesse moyenne entre 6 et 16 km/h, avec des rafales atteignant 21 km/h à MahajangaI.
-**Températures minimales** : entre 23 et 25 °C
-**Températures maximales** : entre 33 et 36 °C.`,
-    `Temps passagèrement nuageux le matin avec des averses éparses, devenant pluvieux l'après-midi sur l'ensemble de la région du Boeny, notamment à Mah
-ajanga, Soalala, Mitsinjo, Marovoay et Ambato-Boeny.
-**Vents** : Vents faibles à modérés, vitesses moyennes comprises entre 7 et 14 km/h, avec des rafales atteignant 19 km/h à MahajangaI.
+    `Temps bien ensoleillé le matin, devenant passagèrement nuageux avec des averses orageuses probables l'après-midi, notamment sur Mahajanga I.
+**Vents** : Vents faibles à modérés de secteur variable, vitesses moyennes entre 8 et 13 km/h, avec des rafales atteignant 21 km/h à Mahajanga I.
+**Températures minimales** : entre 24 et 25 °C
+**Températures maximales** : entre 33 et 37 °C.`,
+    `Temps caractérisé par des averses de pluie éparses à l'Ouest à Soalala et Mitsinjo, ainsi que sur le chef-lieu MahajangaI, alternant avec un ciel plus dégagé et des passages d'averses dans les terres à Marovoay et AmbatoBoeny, et à l'Est à MahajangaII.
+**Vents** : Vents faibles à modérés, soufflant à des vitesses moyennes de 7 à 15 km/h, avec des rafales atteignant 21 km/h à Soalala.
 **Températures minimales** : entre 24 et 25 °C
 **Températures maximales** : entre 33 et 36 °C`
 ];
