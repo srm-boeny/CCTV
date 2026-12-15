@@ -67,18 +67,18 @@ FRONT FROID AXE PAR 24S/35E, 27S/40E ET 32S/46E.
 
 
     const templates = [
-    `Temps clair à peu nuageux devenant passagèrement orageux avec des averses de pluie à AmbatoBoeny dans l'intérieur de la région.
-**Vents** : Vents faibles à modérés de secteur Ouest à Nord-Ouest, soufflant à des vitesses moyennes entre 7 et 15 km/h.
-**Températures minimales** : entre 24 et 27 °C
-**Températures maximales** : entre 30 et 31 °C`,
-    `Temps bien ensoleillé le matin, devenant passagèrement nuageux avec des averses orageuses probables l'après-midi, notamment sur Mahajanga I.
-**Vents** : Vents faibles à modérés de secteur variable, vitesses moyennes entre 8 et 13 km/h, avec des rafales atteignant 21 km/h à Mahajanga I.
+    `Temps nuageux avec des passages pluvieux le matin, devenant pluvieux l'après-midi sur l'ensemble de la région, notamment à MahajangaII à l'Est et Soalala à l'Ouest.
+**Vents** : Vents faibles à modérés, vitesses moyennes entre 8 et 16 km/h, avec des rafales atteignant 22 km/h à MahajangaI.
+**Températures minimales** : entre 23 et 25 °C
+**Températures maximales** : entre 33 et 35 °C.`,
+    `Temps pluvieux ou caractérisé par des averses intermittentes sur l'ensemble de la région, notamment à Soalala et Mitsinjo à l'Ouest, ainsi que dans les zones intérieures comme Marovoay et AmbatoBoeny.
+**Vents** : Vents faibles à modérés, vitesses moyennes comprises entre 7 et 14 km/h, avec des rafales atteignant 17 et 18 km/h à Soalala et MahajangaI.
 **Températures minimales** : entre 24 et 25 °C
-**Températures maximales** : entre 33 et 37 °C.`,
-    `Temps caractérisé par des averses de pluie éparses à l'Ouest à Soalala et Mitsinjo, ainsi que sur le chef-lieu MahajangaI, alternant avec un ciel plus dégagé et des passages d'averses dans les terres à Marovoay et AmbatoBoeny, et à l'Est à MahajangaII.
-**Vents** : Vents faibles à modérés, soufflant à des vitesses moyennes de 7 à 15 km/h, avec des rafales atteignant 21 km/h à Soalala.
-**Températures minimales** : entre 24 et 25 °C
-**Températures maximales** : entre 33 et 36 °C`
+**Températures maximales** : entre 33 et 36 °C.`,
+    `Temps généralement calme et dégagé sur l'ensemble de la région Boeny.
+**Vents** : Vents faibles à modérés de secteurs variables, vitesses comprises entre 3 et 11 km/h.
+**Températures minimales** : 25 °C partout
+**Températures maximales** : entre 29 et 32 °C`
 ];
 
 
