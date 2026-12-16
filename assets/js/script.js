@@ -66,18 +66,19 @@ ANTICYCLONE 1026 HPA AXÉE PAR 38S/41E.
 
 
     const templates = [
-    `Temps nuageux avec des passages pluvieux le matin, devenant pluvieux l'après-midi sur l'ensemble de la région, notamment à MahajangaII à l'Est et Soalala à l'Ouest.
-**Vents** : Vents faibles à modérés, vitesses moyennes entre 8 et 16 km/h, avec des rafales atteignant 22 km/h à MahajangaI.
-**Températures minimales** : entre 23 et 25 °C
-**Températures maximales** : entre 33 et 35 °C.`,
-    `Temps pluvieux ou caractérisé par des averses intermittentes sur l'ensemble de la région, notamment à Soalala et Mitsinjo à l'Ouest, ainsi que dans les zones intérieures comme Marovoay et AmbatoBoeny.
-**Vents** : Vents faibles à modérés, vitesses moyennes comprises entre 7 et 14 km/h, avec des rafales atteignant 17 et 18 km/h à Soalala et MahajangaI.
+    `Temps globalement nuageux avec des averses éparses, notamment à Soalala, AmbatoBoeny, MahajangaII et Marovoay, tandis que le temps reste plus
+ clément à Mitsinjo.
+**Vents** : Vents faibles à modérés de directions variables, vitesse moyenne comprise entre 9 et 17 km/h.
+**Températures minimales** : entre 24 et 26 °C
+**Températures maximales** : entre 30 et 31 °C`,
+    `Temps passagèrement nuageux avec des risques d'averses éparses l'après-midi, notamment à Mitsinjo, Marovoay et Ambato-Boeny.
+**Vents** : Vents faibles à modérés de secteur Est à Sud-Est, vitesse moyenne entre 9 et 17 km/h, avec des rafales atteignant 23 km/h à Mahajanga.
 **Températures minimales** : entre 24 et 25 °C
-**Températures maximales** : entre 33 et 36 °C.`,
-    `Temps généralement calme et dégagé sur l'ensemble de la région Boeny.
-**Vents** : Vents faibles à modérés de secteurs variables, vitesses comprises entre 3 et 11 km/h.
-**Températures minimales** : 25 °C partout
-**Températures maximales** : entre 29 et 32 °C`
+**Températures maximales** : entre 33 et 36 °C`,
+    `Temps pluvieux à l'ouest à Soalala et Mitsinjo le matin, évoluant vers des passages nuageux et de légères averses l'après-midi sur l'ensemble de la région Boeny.
+**Vents** : Vents faibles à modérés, vitesses moyennes comprises entre 6 et 14 km/h, avec des rafales atteignant 15 km/h à Soalala.
+**Températures minimales** : entre 24 et 25 °C
+**Températures maximales** : entre 32 et 36 °C`
 ];
 
 
