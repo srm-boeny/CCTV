@@ -64,18 +64,18 @@ MINIMUM 1010 HPA CENTRE PAR 21.4 S / 68.6 E.
 
 
     const templates = [
-    `Temps partiellement nuageux le matin avec quelques averses, cédant la place à des pluies plus fréquentes l'après-midi sur l'ensemble de la région, notamment à Soalala à l'Ouest et AmbatoBoeny à l'intérieur.
-**Vents** : Vents faibles à modérés, vitesses moyennes entre 8 et 18 km/h, avec des rafales atteignant 23 km/h à Soalala.
+    `Temps pluvieux le matin devenant plus intense l'après-midi, avec des averses orageuses notamment à MahajangaI, AmbatoBoeny et MahajangaII.
+**Vents** : Vents faibles à modérés de directions variables, vitesse moyenne comprise entre 4 et 15 km/h.
+**Températures minimales** : entre 24 et 26 °C
+**Températures maximales** : entre 32 et 35 °C`,
+    `Temps partiellemnt nuageux à passagèrement pluvieux le matin, devenant pluvieux l'après-midi sur l'ensemble de la région, avec des averses plus marquées à Soalala et Mitsinjo à l'Ouest.
+**Vents** : Vents faibles à modérés de secteur Sud à Sud-Sud-Ouest, vitesses moyennes entre 5 et 13 km/h, avec des rafales atteignant 17 km/h à Soalala et MahajangaI.
 **Températures minimales** : entre 25 et 26 °C
-**Températures maximales** : entre 33 et 36 °C.`,
-    `Temps pluvieux le matin cédant la place à des averses ou des pluies l'après-midi sur l'ensemble de la région, avec des pluies modérées à fortes attendues à Marovoay et Mahajanga II.
-**Vents** : Vents faibles à modérés de directions variables, vitesses moyennes entre 8 et 14 km/h, avec des rafales atteignant 19 km/h à Mahajanga I.
-**Températures minimales** : entre 24 et 25 °C
-**Températures maximales** : entre 32 et 36 °C`,
-    `Temps variable marqué par des éclaircies et des passages nuageux le matin, évoluant vers des averses éparses l'après-midi notamment à Mitsinjo et Marovoay, tandis que Mahajanga II profite d'un temps plus dégagé.
-**Vents** : Vents faibles à modérés de secteur Sud-Ouest à Sud, vitesses moyennes entre 6 et 13 km/h, avec des rafales atteignant 18 km/h à Mahajanga I.
+**Températures maximales** : entre 33 et 36 °C`,
+    `Temps passagèrement pluvieux le matin, cédant la place à des pluies plus marquées ou orageuses l'après-midi sur l'ensemble de la région, notamment de fortes pluies à Mitsinjo et MahajangaII.
+**Vents** : Vents faibles à modérés de secteurs sud-ouest à sud-est, avec des vitesses moyennes de 5 à 11 km/h et des rafales atteignant 17 km/h à MahajangaI.
 **Températures minimales** : entre 25 et 26 °C
-**Températures maximales** : entre 33 et 36 °C.`
+**Températures maximales** : entre 33 et 35 °C`
 ];
 
 
