@@ -66,17 +66,17 @@ UN AUTRE MINIMUM 1012 HPA CENTRE PAR 27S / 41E
 
 
     const templates = [
-    `Temps passagèrement nuageux avec des Averses éparses attendues l'après-midi sur l'ensemble de la région Boeny, notamment à MahajangaI, Marovoay et AmbatoBoeny.
-**Vents** : Vents faibles à modérés de secteur sud-ouest à sud-est, vitesse moyenne entre 7 et 16 km/h, avec des rafales atteignant 21 km/h à MahajangaI.
+    `Temps pluvieux dominant sur l'ensemble de la région, avec des averses plus marquées l'après-midi notamment à Soalala et Mitsinjo à l'ouest, ainsi qu'à AmbatoBoeny et Marovoay à l'intérieur des terres, tandis que Mahajanga II à l'est connaîtra un ciel nuageux évoluant vers la pluie.
+**Vents** : Vents faibles à modérés de secteur sud-ouest à ouest, vitesses moyennes comprises entre 8 et 14 km/h, avec des rafales atteignant 14 km/h à Marovoay et Mahajanga II.
 **Températures minimales** : entre 26 et 27 °C
-**Températures maximales** : entre 33 et 37 °C`,
-    `Temps pluvieux le matin, s'intensifiant avec des averses plus marquées l'après-midi sur l'ensemble de la région, notamment à MahajangaII et Mitsinjo.
-**Vents** : Vents faibles à modérés de secteurs variables, vitesses moyennes de 6 à 12 km/h, avec des rafales atteignant 18 km/h à MahajangaI.
-**Températures minimales** : entre 25 et 26 °C
-**Températures maximales** : entre 32 et 35 °C`,
-    `Temps pluvieux le matin, devenant orageux ou caractérisé par de fortes pluies l'après-midi sur l'ensemble de la région Boeny.
-**Vents** : Vents faibles à modérés, vitesses moyennes comprises entre 7 et 12 km/h, avec des rafales atteignant 16 km/h à MahajangaI et 12 km/h à Mitsinjo.
-**Températures minimales** : entre 25 et 26 °C
+**Températures maximales** : entre 31 et 34 °C`,
+    `Temps pluvieux le matin, s'intensifiant avec des averses fortes l'après-midi notamment à Mitsinjo, Marovoay, AmbatoBoeny et MahajangaII.
+**Vents** : Vents faibles à modérés de secteur ouest à nord-ouest, vitesse moyenne entre 6 et 13 km/h, avec des rafales atteignant 19 km/h à MahajangaI.
+**Températures minimales** : entre 24 et 25 °C
+**Températures maximales** : entre 32 et 34 °C.`,
+    `Temps pluvieux le matin, s'intensifiant avec des averses et des pluies orageuses l'après-midi sur l'ensemble de la région, notamment à MahajangaII et AmbatoBoeny.
+**Vents** : Vents faibles à modérés de directions variables, vitesses moyennes entre 7 et 12 km/h, avec des rafales atteignant 13 km/h à AmbatoBoeny, Marovoay et MahajangaII.
+**Températures minimales** : entre 24 et 25 °C
 **Températures maximales** : entre 32 et 34 °C`
 ];
 
