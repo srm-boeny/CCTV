@@ -69,18 +69,18 @@ FRONT FROID AU SUD-OUEST DE LA ZONE.
 
 
     const templates = [
-    `Temps nuageux avec des Averses éparses le matin, évoluant vers des averses de pluie l'après-midi sur l'ensemble de la région, notamment à Soalala, Mitsinjo, Marovoay, AmbatoBoeny et MahajangaII.
-**Vents** : Vents faibles à modérés de secteur ouest à sud-ouest, soufflant entre 8 et 12 km/h, avec des rafales atteignant 14 à 15 km/h à Mitsinjo et Marovoay.
-**Températures minimales** : entre 24 et 26 °C
-**Températures maximales** : entre 32 et 35 °C`,
-    `Temps partiellement nuageux à ensoleillé le matin, évoluant vers des Averses de pluie l'après-midi sur l'ensemble de la région, notamment à Soalala et Mitsinjo à l'Ouest.
-**Vents** : Vents faibles à modérés de secteurs variables, vitesse moyenne entre 4 et 14 km/h, avec des rafales atteignant 18 km/h à MahajangaI.
+    `Temps pluvieux à l'ouest à Soalala et Mitsinjo, ainsi que dans les terres à Marovoay et AmbatoBoeny, devenant nuageux à passagèrement pluvieux ailleurs sur la région.
+**Vents** : Vents faibles à modérés de secteur WSW à SSE, vitesse moyenne entre 6 et 15 km/h, avec des rafales atteignant 19 km/h à Soalala.
 **Températures minimales** : 25 °C partout
-**Températures maximales** : entre 33 et 36 °C`,
-    `Temps ensoleillé à passagèrement nuageux le matin, devenant nuageux avec quelques Averses l'après-midi sur l'ensemble de la région Boeny.
-**Vents** : Vents faibles à modérés de secteur SW à W, vitesses moyennes entre 6 et 13 km/h, avec des rafales atteignant 12 km/h à Marovoay et AmbatoBoeny.
-**Températures minimales** : entre 24 et 25 °C
-**Températures maximales** : entre 33 et 36 °C.`
+**Températures maximales** : entre 33 et 35 °C`,
+    `Temps passagèrement nuageux le matin, devenant pluvieux ou orageux l'après-midi et la nuit sur l'ensemble de la région Boeny, notamment à Marovoay et AmbatoBoeny.
+**Vents** : Vents faibles à modérés de secteur Sud-Ouest à Sud-Est, vitesses moyennes entre 4 et 14 km/h, avec des rafales atteignant 19 km/h à Soalala.
+**Températures minimales** : 25 °C partout.
+**Températures maximales** : entre 34 et 36 °C.`,
+    `Temps passagèrement nuageux avec des pluies faibles ou des averses éparses, notamment à Soalala et Mitsinjo à l'Ouest, ainsi que dans les parties intérieures et à l'Est de la région.
+**Vents** : Vents faibles à modérés de secteur sud-ouest, vitesse moyenne entre 6 et 16 km/h, avec des rafales atteignant 20 km/h à MahajangaI.
+**Températures minimales** : entre 24 et 26 °C
+**Températures maximales** : entre 33 et 37 °C.`
 ];
 
 
