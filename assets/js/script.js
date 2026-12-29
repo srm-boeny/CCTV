@@ -72,18 +72,18 @@ FRONT FROID AXE PAR 28S/36E, 31S/43E ET 36S/50E
 
 
     const templates = [
-    `Temps ensoleillé le matin, évoluant vers des Averses de pluie l'après-midi sur l'ensemble de la région du Boeny.
-**Vents** : Vents faibles à modérés de secteur ESE à SE, vitesse moyenne entre 9 et 15 km/h, avec des rafales atteignant 16 km/h à MahajangaII.
-**Températures minimales** : entre 25 et 26 °C
-**Températures maximales** : entre 36 et 37 °C`,
-    `Temps partiellement nuageux dans l'ensemble de la région le matin, avec des averses faibles à modérées ou de la pluie l'après-midi, notamment à MahajangaI, Marovoay, MahajangaII et Soalala à l'Ouest.
-**Vents** : Vents faibles à modérés de secteur Sud à Sud-Est, vitesse moyenne entre 6 et 15 km/h, avec des rafales atteignant 18 km/h à Soalala et 15 km/h à Mitsinjo.
-**Températures minimales** : entre 25 et 26 °C
+    `Temps partiellement nuageux sur l'ensemble de la région, avec des averses de pluie prévues à Mitsinjo, AmbatoBoeny et Mahajanga II.
+**Vents** : Vents faibles à modérés de secteur Sud à Sud-Est, avec des vitesses moyennes comprises entre 6 et 15 km/h et des rafales atteignant 21 km/h à Soalala.
+**Températures minimales** : entre 25 et 27 °C
 **Températures maximales** : entre 35 et 37 °C`,
-    `Temps largement ensoleillé le matin devenant passagèrement nuageux l'après-midi sur l'ensemble de la région, notamment à MahajangaI, Marovoay et AmbatoBoeny.
-**Vents** : Vents faibles à modérés de secteur Sud-Est, avec des vitesses moyennes de 5 à 16 km/h et des rafales atteignant 21 km/h à MahajangaI.
+    `Temps globalement ensoleillé le matin, avec des averses de pluie éparses attendues l'après-midi à MahajangaI, Marovoay et MahajangaII, et un ciel devenant partiellement nuageux à Mitsinjo et AmbatoBoeny.
+**Vents** : Vents faibles à modérés de secteur sud à sud-est, avec des vitesses moyennes de 7 à 18 km/h et des rafales atteignant 28 km/h à MahajangaI et 22 km/h à MahajangaII.
 **Températures minimales** : entre 24 et 26 °C
-**Températures maximales** : entre 36 et 38 °C`
+**Températures maximales** : entre 36 et 37 °C`,
+    `Temps passagèrement nuageux le matin, devenant orageux ou pluvieux l'après-midi et la nuit notamment à MahajangaI, Marovoay et MahajangaII.
+**Vents** : Vents faibles à modérés, soufflant entre 6 et 16 km/h, avec des rafales atteignant 19 à 21 km/h à Soalala et MahajangaII.
+**Températures minimales** : entre 25 et 26 °C
+**Températures maximales** : entre 36 et 37 °C.`
 ];
 
 
