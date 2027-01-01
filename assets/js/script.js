@@ -66,18 +66,18 @@ PSEUDO FRONT FROID AXE PAR 23S/64E, 25S/69E ET 27S/73E
 
 
     const templates = [
-    `Temps généralement ensoleillé le matin, devenant passagèrement nuageux l'après-midi avec des risques d'averses isolées dans les terres (Marovoay et Ambato-Boeny).
-**Vents** : Vents faibles à modérés de secteur sud à sud-est, soufflant entre 6 et 15 km/h, avec des rafales atteignant 20 km/h à Mahajanga I.
+    `Temps globalement clair et peu nuageux sur l'ensemble de la région Boeny, avec quelques passages nuageux à Soalala et Mahajanga II à l'ouest et à l'est.
+**Vents** : Vents faibles à modérés de secteurs Sud-Ouest à Sud-Est, avec des vitesses moyennes allant de 6 à 15 km/h.
 **Températures minimales** : entre 26 et 28 °C
-**Températures maximales** : entre 36 et 37 °C.`,
-    `Temps globalement ensoleillé à peu nuageux le matin, s'éclaircissant pour devenir majoritairement clair l'après-midi sur l'ensemble de la région, notamment à Mitsinjo, Marovoay et Ambato-Boeny.
-**Vents** : Vents faibles à modérés, vitesses moyennes comprises entre 7 et 14 km/h, avec des rafales atteignant 18 km/h à Marovoay.
-**Températures minimales** : entre 24 et 26 °C
 **Températures maximales** : entre 35 et 37 °C`,
-    `Temps partiellement nuageux sur l'ensemble de la région dans la matinée, avec des averses de pluie prévues l'après-midi à Soalala et Mitsinjo à l'Ouest.
-**Vents** : Vents faibles à modérés, vitesses moyennes de 6 à 13 km/h, avec des rafales atteignant 20 km/h à MahajangaI.
+    `Temps passagèrement nuageux le matin évoluant vers des averses ou des pluies faibles l'après-midi sur l'ensemble de la région, notamment à Soalala et Mitsinjo à l'Ouest.
+**Vents** : Vents faibles à modérés, vitesses moyennes entre 6 et 13 km/h, avec des rafales atteignant 21 km/h à Soalala.
+**Températures minimales** : entre 26 et 27 °C
+**Températures maximales** : entre 35 et 37 °C`,
+    `Temps nuageux à passagèrement nuageux le matin, devenant localement pluvieux l'après-midi notamment à Soalala, Mitsinjo et Marovoay.
+**Vents** : Vents faibles à modérés de secteur Ouest à Sud-Ouest, vitesses moyennes de 7 à 15 km/h avec des rafales atteignant 22 km/h à MahajangaI.
 **Températures minimales** : entre 25 et 26 °C
-**Températures maximales** : entre 35 et 37 °C`
+**Températures maximales** : entre 34 et 37 °C`
 ];
 
 
