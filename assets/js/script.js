@@ -71,18 +71,18 @@ LIGNE DE CONVERGENCE AXÉE PAR 07S/40E, 09S/49E ET 11S/55E.
 
 
     const templates = [
-    `Temps globalement clair et peu nuageux sur l'ensemble de la région Boeny, avec quelques passages nuageux à Soalala et Mahajanga II à l'ouest et à l'est.
-**Vents** : Vents faibles à modérés de secteurs Sud-Ouest à Sud-Est, avec des vitesses moyennes allant de 6 à 15 km/h.
-**Températures minimales** : entre 26 et 28 °C
-**Températures maximales** : entre 35 et 37 °C`,
-    `Temps passagèrement nuageux le matin évoluant vers des averses ou des pluies faibles l'après-midi sur l'ensemble de la région, notamment à Soalala et Mitsinjo à l'Ouest.
-**Vents** : Vents faibles à modérés, vitesses moyennes entre 6 et 13 km/h, avec des rafales atteignant 21 km/h à Soalala.
+    `Temps alternant entre belles éclaircies et averses éparses, avec des pluies faibles attendues par endroits notamment à MahajangaI le matin et à Soalala l'après-midi.
+**Vents** : Vents faibles à modérés, avec des vitesses moyennes comprises entre 7 et 15 km/h et des rafales atteignant 21 km/h à MahajangaI.
 **Températures minimales** : entre 26 et 27 °C
-**Températures maximales** : entre 35 et 37 °C`,
-    `Temps nuageux à passagèrement nuageux le matin, devenant localement pluvieux l'après-midi notamment à Soalala, Mitsinjo et Marovoay.
-**Vents** : Vents faibles à modérés de secteur Ouest à Sud-Ouest, vitesses moyennes de 7 à 15 km/h avec des rafales atteignant 22 km/h à MahajangaI.
+**Températures maximales** : entre 34 et 37 °C.`,
+    `Temps nuageux avec des pluies faibles le matin, évoluant vers des pluies plus marquées l’après-midi sur l'ensemble de la région Boeny, notamment à Soalala, Mitsinjo et AmbatoBoeny.
+**Vents** : Vents faibles à modérés, vitesses moyennes entre 8 et 13 km/h, avec des rafales atteignant 21 km/h à MahajangaI.
+**Températures minimales** : entre 25 et 27 °C
+**Températures maximales** : entre 33 et 36 °C`,
+    `Temps passagèrement nuageux le matin, évoluant vers des averses ou des pluies l'après-midi sur l'ensemble de la région, notamment à Ambato-Boeny et Soalala.
+**Vents** : Vents faibles à modérés de secteur sud-ouest, soufflant entre 6 et 12 km/h, avec des rafales atteignant 18 km/h à Mahajanga I.
 **Températures minimales** : entre 25 et 26 °C
-**Températures maximales** : entre 34 et 37 °C`
+**Températures maximales** : entre 33 et 36 °C`
 ];
 
 
